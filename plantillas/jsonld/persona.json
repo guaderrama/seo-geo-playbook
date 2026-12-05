@@ -1,0 +1,12 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://DOMINIO/#persona-CLAVE",
+  "name": "NOMBRE COMPLETO",
+  "jobTitle": "ROL",
+  "worksFor": { "@id": "https://DOMINIO/#organizacion" },
+  "url": "https://DOMINIO/nosotros/#CLAVE",
+  "image": "https://DOMINIO/img/equipo/CLAVE.webp",
+  "knowsAbout": ["TEMA 1", "TEMA 2"],
+  "sameAs": ["https://PERFIL-OFICIAL-VERIFICADO"]
+}

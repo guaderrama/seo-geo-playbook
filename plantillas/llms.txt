@@ -1,0 +1,20 @@
+# {Nombre}
+
+> {Frase canónica: quién es, qué hace, para quién, dónde, desde cuándo.}
+
+Hechos canónicos:
+- Nombre:
+- Fundación:
+- Servicios:
+- Zonas:
+- Equipo:
+- Contacto: {URL}
+
+## {Sección principal}
+- [Página](URL): descripción factual de una línea.
+
+## Blog
+- [Título](URL): descripción.
+
+## Optional
+- [Página secundaria](URL): descripción.

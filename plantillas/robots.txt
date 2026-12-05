@@ -1,0 +1,10 @@
+# robots.txt para un sitio estático (sin rutas privadas).
+# Los grupos NO heredan de "*": si un bot tiene grupo propio, repite ahí los Disallow que apliquen.
+User-agent: *
+Allow: /
+
+# Entrenamiento: decisión del dueño. Para bloquear uno, dale su propio grupo:
+# User-agent: GPTBot
+# Disallow: /
+
+Sitemap: https://DOMINIO/sitemap.xml

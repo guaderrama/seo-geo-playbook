@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://DOMINIO/proyectos/SLUG/#proyecto",
+      "name": "NOMBRE DEL PROYECTO",
+      "description": "Descripción factual visible en la página",
+      "url": "https://DOMINIO/proyectos/SLUG/",
+      "creator": { "@id": "https://DOMINIO/#organizacion" },
+      "contributor": [{ "@id": "https://DOMINIO/#persona-CLAVE" }],
+      "dateCreated": "AAAA",
+      "locationCreated": { "@type": "Place", "name": "Ciudad, Estado, País" },
+      "image": ["https://DOMINIO/img/proyectos/SLUG/1.webp"],
+      "inLanguage": "es-MX"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://DOMINIO/" },
+        { "@type": "ListItem", "position": 2, "name": "Proyectos", "item": "https://DOMINIO/proyectos/" },
+        { "@type": "ListItem", "position": 3, "name": "NOMBRE DEL PROYECTO" }
+      ]
+    }
+  ]
+}

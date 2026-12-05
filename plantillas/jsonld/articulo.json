@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "TÍTULO",
+      "description": "DESCRIPCIÓN",
+      "url": "https://DOMINIO/blog/SLUG",
+      "inLanguage": "es-MX",
+      "datePublished": "AAAA-MM-DD",
+      "dateModified": "AAAA-MM-DD",
+      "author": { "@type": "Person", "name": "NOMBRE", "jobTitle": "ROL", "worksFor": { "@id": "https://DOMINIO/#organizacion" } },
+      "publisher": { "@id": "https://DOMINIO/#organizacion" },
+      "image": "https://DOMINIO/img/IMAGEN.webp"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://DOMINIO/" },
+        { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://DOMINIO/blog/" },
+        { "@type": "ListItem", "position": 3, "name": "TÍTULO", "item": "https://DOMINIO/blog/SLUG" }
+      ]
+    }
+  ]
+}

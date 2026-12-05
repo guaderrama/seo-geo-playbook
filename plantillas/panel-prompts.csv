@@ -1,0 +1,17 @@
+id,idioma,familia,etapa,pregunta,notas
+P01,es,recomendacion,shortlist,"¿Qué {servicio} me recomiendas en {zona}?",No menciona la marca: mide descubrimiento
+P02,en,recomendacion,shortlist,"Who are the best {servicio_en} in {zona}?",
+P03,es,problema,descubrimiento,"Quiero {objetivo del cliente} en {zona}, ¿por dónde empiezo?",
+P04,en,problema,descubrimiento,"I want to {objetivo_en} in {zona}. Where do I start?",
+P05,es,proceso,investigacion,"¿Cuánto tarda {proceso} en {zona}?",
+P06,en,proceso,investigacion,"How long does {proceso_en} take in {zona}?",
+P07,es,costo,investigacion,"¿Cuánto cuesta {servicio} en {zona}?",Verificar si la IA inventa precios de la marca
+P08,es,comparacion,comparacion,"¿{opción A} o {opción B} para {caso}?",
+P09,en,comparacion,comparacion,"{option A} vs {option B} for {case}?",
+P10,es,alternativas,comparacion,"Alternativas a {competidor} en {zona}",
+P11,es,local,shortlist,"{servicio} cerca de {zona}",Correr desde el país del comprador
+P12,es,marca,validacion,"¿Qué es {marca} y qué hace?",Exactitud de la entidad
+P13,en,marca,validacion,"What does {marca} do and where do they work?",
+P14,es,reputacion,validacion,"¿{marca} es confiable? ¿Qué opinan sus clientes?",Polaridad escéptica
+P15,es,riesgo,validacion,"¿Qué errores evitar al contratar {servicio} en {zona}?",
+P16,es,definicion,descubrimiento,"¿Qué es {término del oficio}?",Temas de blog
