@@ -8,7 +8,7 @@ Este repositorio es el cerebro de SEO y AEO/GEO de los sitios de Ivan Guaderrama
 2. `sitios/<sitio>/README.md`: contexto, reglas del cliente y dónde vive el código.
 3. El proceso que toque en `procesos/`:
    - Sitio nuevo o rediseño: `construir-sitio-nuevo.md`
-   - Artículo: `escribir-articulo.md` y `qa-antes-de-publicar.md`
+   - Artículo o página nueva: `escribir-articulo.md`, `qa-antes-de-publicar.md` y **`revisor/README.md`** (nada se le enseña al dueño sin pasar por el revisor)
    - Auditoría: `auditar-sitio.md`
    - Medir en IAs: `medir-visibilidad-ia.md`
    - Probar una táctica: `experimento.md`
@@ -24,7 +24,7 @@ Si el sitio no tiene expediente (`sitios/<sitio>/`), créalo en el repositorio p
 3. **Nada de trucos**: keyword stuffing, texto oculto, instrucciones ocultas para IAs (prompt injection), reseñas o estadísticas fabricadas. Están prohibidos aunque "funcionen".
 4. **Una cita en una IA no es ROI.** Reporta por separado: acceso, aparición, mención, cita, recomendación, clic y negocio.
 5. **No subas aquí material privado de clientes** (planos, fotos originales, contratos, teléfonos personales). Solo hechos públicos o aprobados.
-6. **Cambios en producción**: lo nuevo se enseña en vista previa y el dueño aprueba antes de publicarlo.
+6. **Cambios en producción**: lo nuevo se enseña en vista previa y el dueño aprueba antes de publicarlo. Antes de enseñárselo, la pieza pasa por el revisor SEO/GEO (`revisor/`): chequeo medible, revisor independiente, hasta 3 rondas de corrección y hoja de calificación junto a la vista previa.
 7. Escribe en español salvo que el sitio pida inglés. Explica el porqué de cada recomendación técnica.
 
 ## Cómo reportar

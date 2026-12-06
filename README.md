@@ -18,7 +18,8 @@ Cada agente empieza sin memoria. Si el conocimiento vive en un chat, se pierde; 
 | `procesos/` | Diseñar un sitio nuevo, escribir un artículo, revisión antes de publicar, auditar, medir visibilidad en IAs, probar tácticas y mantener esto al día |
 | `plantillas/` | Brief, artículo, entrevista al experto, experimento, robots.txt, llms.txt, JSON-LD (organización, persona, proyecto, artículo), panel de prompts por familias |
 | `sitios/<sitio>/` | Expediente de cada sitio: hechos verificados, entidad, temas, superficies prioritarias, estado técnico |
-| `scripts/` | Utilidades sin dependencias (por ejemplo, revisar qué ve un crawler de IA en una página) |
+| `scripts/` | Utilidades sin dependencias: qué ve un crawler de IA en una página (`revisar_pagina.py`) y el chequeo medible del revisor (`revisar_borrador.py`) |
+| `revisor/` | Revisor SEO/GEO: rúbrica, instrucciones del revisor independiente, hoja de calificación y ejemplos de calibración. Toda pieza pasa por aquí antes de enseñársela al dueño |
 
 ## Origen del método
 
