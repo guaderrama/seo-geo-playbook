@@ -2,6 +2,9 @@
 
 Las IAs citan mucho a terceros (medios, directorios, foros, video). Lo que otros dicen de la marca pesa, y se gana con algo que merezca ser citado. [Probable: correlacional]
 
+## A quién buscar primero
+A los sitios que la IA ya cita en nuestras preguntas: los dominios citados del panel (`procesos/medir-visibilidad-ia.md`), ordenados por número de citas, no por autoridad. La revisión incluye Reddit y YouTube (hilos y videos concretos). Dentro de esa lista se aplica el orden de abajo. Ningún contacto sale sin la aprobación de Iván.
+
 ## Orden de prioridad (de menor a mayor esfuerzo)
 1. **Menciones reales sin enlace**: localizar dónde ya se nombra a la marca y pedir la atribución.
 2. **Enlaces perdidos o rotos**: restaurar o redirigir URLs propias que daban 404.
